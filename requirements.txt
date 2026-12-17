@@ -1,6 +1,10 @@
-# For predict.py. The saved models were written with these versions of scikit-learn and xgboost.
+# Python 3.12
+# The saved models were written with these versions of scikit-learn and xgboost.
 scikit-learn==1.9.1
 xgboost==3.4.2
-joblib
-numpy
-pandas
+shap==0.52.0
+kneed==0.9.0
+numpy==2.5.4
+pandas==3.1.1
+joblib==1.6.0
+fastparquet==2026.9.0

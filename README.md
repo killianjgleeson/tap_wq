@@ -51,6 +51,10 @@ All network and WQ features (~100+)
   --> results/final_results.csv
   --> results/final_model_shap.pkl
 ```
+> **Algorithm selection**: `04_kneedle_final_shap.py` tunes a single algorithm, chosen beforehand by cross-validation F1. For the published work all three algorithms were tuned and the one with the best test set F1 was taken forward to SHAP analysis.
+
+> **Environment**: Python and package versions are listed in `requirements.txt`.
+
 # Trained Models
 
 The final models for low chlorine, high iron and high contacts are saved in `models/`. To make predictions on new data use `predict.py` script.
